@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <BuildTasksDirectory Condition=" '$(BuildTasksDirectory)' == ''">$(MSBuildProgramFiles32)\MSBuild\Microsoft\Dynamics\AX</BuildTasksDirectory>
+    <Model>CarRentalmodel</Model>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <OutputPath>bin</OutputPath>
+    <SchemaVersion>2.0</SchemaVersion>
+    <GenerateCrossReferences>True</GenerateCrossReferences>
+    <RunAppCheckerRules>False</RunAppCheckerRules>
+    <LogAppcheckerDiagsAsErrors>False</LogAppcheckerDiagsAsErrors>
+    <DeployOnline>False</DeployOnline>
+    <ProjectGuid>{0626e41f-3331-42a4-9431-3997eb13d5f3}</ProjectGuid>
+    <Name>rent</Name>
+    <RootNamespace>firstproject</RootNamespace>
+    <StartupType>Class</StartupType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <Configuration>Debug</Configuration>
+    <DBSyncInBuild>True</DBSyncInBuild>
+    <GenerateFormAdaptors>False</GenerateFormAdaptors>
+    <Company>
+    </Company>
+    <Partition>initial</Partition>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DataEntityExpandParentChildRelations>False</DataEntityExpandParentChildRelations>
+    <DataEntityUseLabelTextAsFieldName>False</DataEntityUseLabelTextAsFieldName>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Base Enums\" />
+    <Folder Include="Classes\" />
+    <Folder Include="Data Entities\" />
+    <Folder Include="Display Menu Items\" />
+    <Folder Include="EDT Strings\" />
+    <Folder Include="Form Extensions\" />
+    <Folder Include="Forms\" />
+    <Folder Include="Label Files\" />
+    <Folder Include="Menu Extensions\" />
+    <Folder Include="Menus\" />
+    <Folder Include="Security Privileges\" />
+    <Folder Include="Security Roles\" />
+    <Folder Include="Table Extensions\" />
+    <Folder Include="Tables\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AxClass\CR_CodeNumseq">
+      <SubType>Content</SubType>
+      <Name>CR_CodeNumseq</Name>
+      <Link>Classes\CR_CodeNumseq</Link>
+    </Content>
+    <Content Include="AxClass\CR_RentNumberseq">
+      <SubType>Content</SubType>
+      <Name>CR_RentNumberseq</Name>
+      <Link>Classes\CR_RentNumberseq</Link>
+    </Content>
+    <Content Include="AxClass\CustTable_CarRentalmodel_Extension">
+      <SubType>Content</SubType>
+      <Name>CustTable_CarRentalmodel_Extension</Name>
+      <Link>Classes\CustTable_CarRentalmodel_Extension</Link>
+    </Content>
+    <Content Include="AxClass\PurchLine_CarRentalmodel_Extension">
+      <SubType>Content</SubType>
+      <Name>PurchLine_CarRentalmodel_Extension</Name>
+      <Link>Classes\PurchLine_CarRentalmodel_Extension</Link>
+    </Content>
+    <Content Include="AxClass\SalesLine_CarRentalmodel_Extension">
+      <SubType>Content</SubType>
+      <Name>SalesLine_CarRentalmodel_Extension</Name>
+      <Link>Classes\SalesLine_CarRentalmodel_Extension</Link>
+    </Content>
+    <Content Include="AxDataEntityView\CR_CarEntity">
+      <SubType>Content</SubType>
+      <Name>CR_CarEntity</Name>
+      <Link>Data Entities\CR_CarEntity</Link>
+    </Content>
+    <Content Include="AxEdt\CarId">
+      <SubType>Content</SubType>
+      <Name>CarId</Name>
+      <Link>EDT Strings\CarId</Link>
+    </Content>
+    <Content Include="AxEdt\RentId">
+      <SubType>Content</SubType>
+      <Name>RentId</Name>
+      <Link>EDT Strings\RentId</Link>
+    </Content>
+    <Content Include="AxEnum\CarStatus">
+      <SubType>Content</SubType>
+      <Name>CarStatus</Name>
+      <Link>Base Enums\CarStatus</Link>
+    </Content>
+    <Content Include="AxEnum\RentStatus">
+      <SubType>Content</SubType>
+      <Name>RentStatus</Name>
+      <Link>Base Enums\RentStatus</Link>
+    </Content>
+    <Content Include="AxFormExtension\CustParameters.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>CustParameters.CarRentalmodel</Name>
+      <Link>Form Extensions\CustParameters.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxFormExtension\CustTable.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>CustTable.CarRentalmodel</Name>
+      <Link>Form Extensions\CustTable.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxFormExtension\VendParameters.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>VendParameters.CarRentalmodel</Name>
+      <Link>Form Extensions\VendParameters.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxForm\CR_CarTable">
+      <SubType>Content</SubType>
+      <Name>CR_CarTable</Name>
+      <Link>Forms\CR_CarTable</Link>
+    </Content>
+    <Content Include="AxForm\CR_CarTransaction">
+      <SubType>Content</SubType>
+      <Name>CR_CarTransaction</Name>
+      <Link>Forms\CR_CarTransaction</Link>
+    </Content>
+    <Content Include="AxLabelFile\CR_label_ar-001">
+      <SubType>Content</SubType>
+      <Name>CR_label_ar-001</Name>
+      <Link>Label Files\CR_label_ar-001</Link>
+    </Content>
+    <Content Include="AxLabelFile\CR_label_en-US">
+      <SubType>Content</SubType>
+      <Name>CR_label_en-US</Name>
+      <Link>Label Files\CR_label_en-US</Link>
+    </Content>
+    <Content Include="AxMenuExtension\MainMenu.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>MainMenu.CarRentalmodel</Name>
+      <Link>Menu Extensions\MainMenu.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxMenuItemDisplay\CR_CarTable">
+      <SubType>Content</SubType>
+      <Name>CR_CarTable</Name>
+      <Link>Display Menu Items\CR_CarTable</Link>
+    </Content>
+    <Content Include="AxMenuItemDisplay\CR_CarTransaction">
+      <SubType>Content</SubType>
+      <Name>CR_CarTransaction</Name>
+      <Link>Display Menu Items\CR_CarTransaction</Link>
+    </Content>
+    <Content Include="AxMenu\CR_RentCarModule">
+      <SubType>Content</SubType>
+      <Name>CR_RentCarModule</Name>
+      <Link>Menus\CR_RentCarModule</Link>
+    </Content>
+    <Content Include="AxSecurityPrivilege\CR_CarEntityMaintain">
+      <SubType>Content</SubType>
+      <Name>CR_CarEntityMaintain</Name>
+      <Link>Security Privileges\CR_CarEntityMaintain</Link>
+    </Content>
+    <Content Include="AxSecurityPrivilege\CR_CarEntityView">
+      <SubType>Content</SubType>
+      <Name>CR_CarEntityView</Name>
+      <Link>Security Privileges\CR_CarEntityView</Link>
+    </Content>
+    <Content Include="AxSecurityPrivilege\CR_CarPrivilege">
+      <SubType>Content</SubType>
+      <Name>CR_CarPrivilege</Name>
+      <Link>Security Privileges\CR_CarPrivilege</Link>
+    </Content>
+    <Content Include="AxSecurityRole\CR_CarRentRole">
+      <SubType>Content</SubType>
+      <Name>CR_CarRentRole</Name>
+      <Link>Security Roles\CR_CarRentRole</Link>
+    </Content>
+    <Content Include="AxSecurityRole\CR_TestRole">
+      <SubType>Content</SubType>
+      <Name>CR_TestRole</Name>
+      <Link>Security Roles\CR_TestRole</Link>
+    </Content>
+    <Content Include="AxTableExtension\CustParameters.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>CustParameters.CarRentalmodel</Name>
+      <Link>Table Extensions\CustParameters.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxTableExtension\VendParameters.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>VendParameters.CarRentalmodel</Name>
+      <Link>Table Extensions\VendParameters.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxTable\CR_CarStaging">
+      <SubType>Content</SubType>
+      <Name>CR_CarStaging</Name>
+      <Link>Tables\CR_CarStaging</Link>
+    </Content>
+    <Content Include="AxTable\CR_CarTable">
+      <SubType>Content</SubType>
+      <Name>CR_CarTable</Name>
+      <Link>Tables\CR_CarTable</Link>
+    </Content>
+    <Content Include="AxTable\CR_RentLine">
+      <SubType>Content</SubType>
+      <Name>CR_RentLine</Name>
+      <Link>Tables\CR_RentLine</Link>
+    </Content>
+    <Content Include="AxTable\CR_RentTable">
+      <SubType>Content</SubType>
+      <Name>CR_RentTable</Name>
+      <Link>Tables\CR_RentTable</Link>
+    </Content>
+    <Content Include="CR_label.ar-001.label.txt">
+      <SubType>Content</SubType>
+      <Name>CR_label.ar-001.label.txt</Name>
+      <DependentUpon>AxLabelFile\CR_label_ar-001</DependentUpon>
+    </Content>
+    <Content Include="CR_label.en-US.label.txt">
+      <SubType>Content</SubType>
+      <Name>CR_label.en-US.label.txt</Name>
+      <DependentUpon>AxLabelFile\CR_label_en-US</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.Common.targets" />
+  <Import Project="$(BuildTasksDirectory)\Microsoft.Dynamics.Framework.Tools.BuildTasks.17.0.targets" />
+</Project>

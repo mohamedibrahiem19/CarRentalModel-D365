@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <BuildTasksDirectory Condition=" '$(BuildTasksDirectory)' == ''">$(MSBuildProgramFiles32)\MSBuild\Microsoft\Dynamics\AX</BuildTasksDirectory>
+    <Model>CarRentalmodel</Model>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <OutputPath>bin</OutputPath>
+    <SchemaVersion>2.0</SchemaVersion>
+    <GenerateCrossReferences>True</GenerateCrossReferences>
+    <RunAppCheckerRules>False</RunAppCheckerRules>
+    <LogAppcheckerDiagsAsErrors>False</LogAppcheckerDiagsAsErrors>
+    <DeployOnline>False</DeployOnline>
+    <ProjectGuid>{33796b42-4ddb-4ee4-b969-e27c20b7aa43}</ProjectGuid>
+    <Name>Reports</Name>
+    <RootNamespace>Reports</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <Configuration>Debug</Configuration>
+    <DBSyncInBuild>True</DBSyncInBuild>
+    <GenerateFormAdaptors>False</GenerateFormAdaptors>
+    <Company>
+    </Company>
+    <Partition>initial</Partition>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DataEntityExpandParentChildRelations>False</DataEntityExpandParentChildRelations>
+    <DataEntityUseLabelTextAsFieldName>False</DataEntityUseLabelTextAsFieldName>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Classes\" />
+    <Folder Include="Form Extensions\" />
+    <Folder Include="Menu Extensions\" />
+    <Folder Include="Output Menu Items\" />
+    <Folder Include="Reports\" />
+    <Folder Include="Simple Queries\" />
+    <Folder Include="Tables\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AxClass\CR_AccountTransactionControllerevent">
+      <SubType>Content</SubType>
+      <Name>CR_AccountTransactionControllerevent</Name>
+      <Link>Classes\CR_AccountTransactionControllerevent</Link>
+    </Content>
+    <Content Include="AxClass\CR_CustDP">
+      <SubType>Content</SubType>
+      <Name>CR_CustDP</Name>
+      <Link>Classes\CR_CustDP</Link>
+    </Content>
+    <Content Include="AxClass\CR_CustTransactionContract">
+      <SubType>Content</SubType>
+      <Name>CR_CustTransactionContract</Name>
+      <Link>Classes\CR_CustTransactionContract</Link>
+    </Content>
+    <Content Include="AxClass\CR_CustTransactionController">
+      <SubType>Content</SubType>
+      <Name>CR_CustTransactionController</Name>
+      <Link>Classes\CR_CustTransactionController</Link>
+    </Content>
+    <Content Include="AxFormExtension\CustTable.CarRentalmodel1">
+      <SubType>Content</SubType>
+      <Name>CustTable.CarRentalmodel1</Name>
+      <Link>Form Extensions\CustTable.CarRentalmodel1</Link>
+    </Content>
+    <Content Include="AxMenuExtension\AccountsReceivable.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>AccountsReceivable.CarRentalmodel</Name>
+      <Link>Menu Extensions\AccountsReceivable.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxMenuItemOutput\CR_CustReportDP">
+      <SubType>Content</SubType>
+      <Name>CR_CustReportDP</Name>
+      <Link>Output Menu Items\CR_CustReportDP</Link>
+    </Content>
+    <Content Include="AxQuery\CR_custQuery">
+      <SubType>Content</SubType>
+      <Name>CR_custQuery</Name>
+      <Link>Simple Queries\CR_custQuery</Link>
+    </Content>
+    <Content Include="AxReport\CR_CustReport">
+      <SubType>Content</SubType>
+      <Name>CR_CustReport</Name>
+      <Link>Reports\CR_CustReport</Link>
+    </Content>
+    <Content Include="AxTable\CR_CustTmp">
+      <SubType>Content</SubType>
+      <Name>CR_CustTmp</Name>
+      <Link>Tables\CR_CustTmp</Link>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.Common.targets" />
+  <Import Project="$(BuildTasksDirectory)\Microsoft.Dynamics.Framework.Tools.BuildTasks.17.0.targets" />
+</Project>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <BuildTasksDirectory Condition=" '$(BuildTasksDirectory)' == ''">$(MSBuildProgramFiles32)\MSBuild\Microsoft\Dynamics\AX</BuildTasksDirectory>
+    <Model>CarRentalmodel</Model>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <OutputPath>bin</OutputPath>
+    <SchemaVersion>2.0</SchemaVersion>
+    <GenerateCrossReferences>True</GenerateCrossReferences>
+    <RunAppCheckerRules>False</RunAppCheckerRules>
+    <LogAppcheckerDiagsAsErrors>False</LogAppcheckerDiagsAsErrors>
+    <DeployOnline>False</DeployOnline>
+    <ProjectGuid>{d76b44fd-9057-431d-9bd1-498d858afa7d}</ProjectGuid>
+    <Name>CR_DriverInfo</Name>
+    <RootNamespace>CR_DriverInfo</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <Configuration>Debug</Configuration>
+    <DBSyncInBuild>True</DBSyncInBuild>
+    <GenerateFormAdaptors>False</GenerateFormAdaptors>
+    <Company>
+    </Company>
+    <Partition>initial</Partition>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DataEntityExpandParentChildRelations>False</DataEntityExpandParentChildRelations>
+    <DataEntityUseLabelTextAsFieldName>False</DataEntityUseLabelTextAsFieldName>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Classes\" />
+    <Folder Include="Form Extensions\" />
+    <Folder Include="Reports\" />
+    <Folder Include="Table Extensions\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AxClass\CR_Packingevent">
+      <SubType>Content</SubType>
+      <Name>CR_Packingevent</Name>
+      <Link>Classes\CR_Packingevent</Link>
+    </Content>
+    <Content Include="AxClass\CustInvoiceJour_CarRentalmodel_Extension">
+      <SubType>Content</SubType>
+      <Name>CustInvoiceJour_CarRentalmodel_Extension</Name>
+      <Link>Classes\CustInvoiceJour_CarRentalmodel_Extension</Link>
+    </Content>
+    <Content Include="AxClass\ProdTable_CarRentalmodel_Extension">
+      <SubType>Content</SubType>
+      <Name>ProdTable_CarRentalmodel_Extension</Name>
+      <Link>Classes\ProdTable_CarRentalmodel_Extension</Link>
+    </Content>
+    <Content Include="AxClass\SalesParmTable_CarRentalmodel_Extension">
+      <SubType>Content</SubType>
+      <Name>SalesParmTable_CarRentalmodel_Extension</Name>
+      <Link>Classes\SalesParmTable_CarRentalmodel_Extension</Link>
+    </Content>
+    <Content Include="AxFormExtension\CustInvoiceJournal.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>CustInvoiceJournal.CarRentalmodel</Name>
+      <Link>Form Extensions\CustInvoiceJournal.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxFormExtension\ProdTableListPage.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>ProdTableListPage.CarRentalmodel</Name>
+      <Link>Form Extensions\ProdTableListPage.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxFormExtension\SalesEditLines.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>SalesEditLines.CarRentalmodel</Name>
+      <Link>Form Extensions\SalesEditLines.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxFormExtension\SalesTable.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>SalesTable.CarRentalmodel</Name>
+      <Link>Form Extensions\SalesTable.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxReport\SalesInvoiceCR">
+      <SubType>Content</SubType>
+      <Name>SalesInvoiceCR</Name>
+      <Link>Reports\SalesInvoiceCR</Link>
+    </Content>
+    <Content Include="AxTableExtension\CustInvoiceJour.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>CustInvoiceJour.CarRentalmodel</Name>
+      <Link>Table Extensions\CustInvoiceJour.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxTableExtension\ProdTable.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>ProdTable.CarRentalmodel</Name>
+      <Link>Table Extensions\ProdTable.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxTableExtension\SalesInvoiceHeaderFooterTmp.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>SalesInvoiceHeaderFooterTmp.CarRentalmodel</Name>
+      <Link>Table Extensions\SalesInvoiceHeaderFooterTmp.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxTableExtension\SalesParmTable.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>SalesParmTable.CarRentalmodel</Name>
+      <Link>Table Extensions\SalesParmTable.CarRentalmodel</Link>
+    </Content>
+    <Content Include="AxTableExtension\SalesTable.CarRentalmodel">
+      <SubType>Content</SubType>
+      <Name>SalesTable.CarRentalmodel</Name>
+      <Link>Table Extensions\SalesTable.CarRentalmodel</Link>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.Common.targets" />
+  <Import Project="$(BuildTasksDirectory)\Microsoft.Dynamics.Framework.Tools.BuildTasks.17.0.targets" />
+</Project>
